@@ -57,17 +57,12 @@
 
 ---
 
-### GitHub Activity & Streak
+### GitHub Streak
 <div align="center">
-  <img height="155" src="https://streak-stats.demolab.com?user=AgilPrayoga04&theme=dark&background=0d1117&border=27272f&ring=f26b1d&fire=f26b1d&currStreakLabel=f26b1d" alt="GitHub Streak" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AgilPrayoga04&layout=compact&theme=dark&bg_color=0d1117&title_color=f26b1d&border_color=27272f" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=AgilPrayoga04&theme=dark&background=0d1117&border=27272f&ring=f26b1d&fire=f26b1d&currStreakLabel=f26b1d" alt="GitHub Streak" />
 </div>
 
 <br/>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AgilPrayoga04&bg_color=0d1117&color=d4d4dc&line=f26b1d&point=ff8234&area=true&area_color=f26b1d&hide_border=false&custom_title=Contribution%20Graph" alt="Activity Graph" />
-</div>
 
 <!-- Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f26b1d,50:1f1612,100:0d1117&height=90&section=footer" alt="Footer" />
