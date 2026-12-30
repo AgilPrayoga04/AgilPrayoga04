@@ -48,7 +48,8 @@
         <li>Pratinjau naskah A4, cetak Kartu Kendali A4 PDF, serta UI responsif mobile &amp; desktop</li>
       </ul>
       <p>
-        <a href="https://github.com/AgilPrayoga04/sibimbingan"><img src="https://img.shields.io/badge/Source_Code-Repository-0284C7?style=flat-square&logo=github&logoColor=white" alt="Repo SiBimbingan" /></a>
+        <a href="https://sibimbingan.giilzdev.cv"><img src="https://img.shields.io/badge/Live_Demo-Visit_Site-0284C7?style=flat-square" alt="Live Demo SiBimbingan" /></a>
+        <a href="https://github.com/AgilPrayoga04/sibimbingan"><img src="https://img.shields.io/badge/Source_Code-Repository-0f172a?style=flat-square&logo=github&logoColor=white" alt="Repo SiBimbingan" /></a>
       </p>
     </td>
   </tr>
