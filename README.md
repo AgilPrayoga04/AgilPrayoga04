@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Wave Dark Obsidian + Blueprint Blue -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070a10,50:0b1f3a,100:0284c7&height=175&section=header&text=Agil%20Prayoga&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20Student%20%C2%B7%20System%20Analyst%20%C2%B7%20Software%20%26%20Web%20Developer&descAlignY=62&descSize=14&animation=fadeIn" alt="Header Agil Prayoga" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070a10,50:0b1f3a,100:0284c7&height=175&section=header&text=Agil%20Prayoga&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20Student%20%C2%B7%20System%20Analyst%20%C2%B7%20Software%20Developer&descAlignY=62&descSize=14&animation=fadeIn" alt="Header Agil Prayoga" />
 
 <!-- Animasi Teks Mengetik -->
 <a href="https://giilzdev.cv">
